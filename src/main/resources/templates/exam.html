@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Java Programming Examination</h1>
+
+    <h2 id="timer">15:00</h2>
+
+    <form id="examForm" action="/submit" method="post">
+
+        <div th:each="q : ${questions}">
+            <h3 th:text="${q.question}"></h3>
+
+            <div th:each="option, stat : ${q.options}">
+                <label>
+                    <input type="radio"
+                           th:name="${'q' + q.id}"
+                           th:value="${stat.index}">
+                    <span th:text="${option}"></span>
+                </label>
+                <br>
+            </div>
+        </div>
+
+        <button type="submit">Submit Examination</button>
+
+    </form>
+</div>
+
+<script>
+    let remaining = 15 * 60;
+
+    const timer = document.getElementById("timer");
+    const form = document.getElementById("examForm");
+
+    const countdown = setInterval(function() {
+
+        let minutes = Math.floor(remaining / 60);
+        let seconds = remaining % 60;
+
+        timer.textContent =
+            String(minutes).padStart(2, '0') + ":" +
+            String(seconds).padStart(2, '0');
+
+        if (remaining <= 0) {
+            clearInterval(countdown);
+            form.submit();
+        }
+
+        remaining--;
+
+    }, 1000);
+</script>
+
+</body>
+</html>

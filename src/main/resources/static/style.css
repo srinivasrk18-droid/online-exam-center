@@ -1,0 +1,57 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #cccccc;
+}
+
+h1 {
+    color: #164b85;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+input[type=text],
+input[type=password] {
+    width: 95%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background: #1769aa;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #0c477b;
+}
+
+label {
+    line-height: 2;
+}
+
+#timer {
+    color: red;
+    text-align: right;
+}

@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Online Examination Center</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Online Examination Center</h1>
+    <h2>Student Login</h2>
+
+    <form action="/login" method="post">
+        <input type="text"
+               name="username"
+               placeholder="Username"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Password"
+               required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p style="color:red" th:text="${error}"></p>
+
+    <p>Demo Username: student</p>
+    <p>Demo Password: 1234</p>
+</div>
+
+</body>
+</html>

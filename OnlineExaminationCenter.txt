@@ -1,0 +1,25 @@
+OnlineExaminationCenter/
+│
+├── pom.xml
+├── Procfile
+├── system.properties
+│
+└── src/
+    └── main/
+        ├── java/
+        │   └── com/exam/
+        │       ├── ExamApplication.java
+        │       ├── ExamController.java
+        │       └── Question.java
+        │
+        └── resources/
+            ├── application.properties
+            │
+            ├── templates/
+            │   ├── login.html
+            │   ├── home.html
+            │   ├── exam.html
+            │   └── result.html
+            │
+            └── static/
+                └── style.css
